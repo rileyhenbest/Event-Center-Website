@@ -6,7 +6,7 @@ This project represents a fictional event center focused on gaming, anime, manga
 
 Project Structure
 /project-folder
-│
+
 ├── index.html      # Home page
 ├── about.html      # About + staff page
 ├── events.html     # Event schedule page
